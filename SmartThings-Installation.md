@@ -8,3 +8,5 @@
 6. Select either Zones or Programs as devices. Example below is picking zones
 ![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image3.png)![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image4.png)
 ![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image5.png)
+7. All your zone/program should appear in Things section now
+![](http://smartthings.copyninja.net/smartthings/RainMachine/phone.image6.png)
