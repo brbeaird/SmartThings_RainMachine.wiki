@@ -1,6 +1,6 @@
-* SmartThings doesn't have a good way to call the REST services through LAN, at least there's no documentation on how to retrieve replies through SmartHub. RainMachine is purely local on your network. In order to communicate, this has to be exposed through port forwarding. Refer to [prerequisite](https://github.com/copy-ninja/SmartThings_RainMachine/wiki/Prerequisite) for more information
+* Previous versions of this SmartApp required port forwarding to expose your RainMachine device to the Internet so the SmartThings servers could access it. In the latest version of the SmartApp, this is no longer necessary. All traffic is routed between your SmartThings hub and Rainmachine device through your local network!
 
-* SmartThings can't handle self signed SSL for now. RainMachine SSL gives you cert that won't be recognized by any other addresses other than RainMachine's own address. Therefore this is why port 80 has to be forwarded.
+* SmartThings can't handle SSL for now. This means the hub can't connect to your Rainmachine HTTPS URL. In the setup process, you'll need to make sure and enter in the HTTP port, which should be either 80 or 18080 (for the mini-8). This shouldn't be a problem as the Rainmachine devices do allow access via HTTP as long as it's over your local network.
 
-* Polling in each SmartThings evice types occurs around every 10 minutes. It is reported that it is not very consistent. The devices may not show the real status.
+* Sometimes the SmartThings phone app doesn't immediately show the correct status of a zone or program, especially if you manually turned it on or off. This is typically remedied within a few minutes once the SmartApp polls the Rainmachine device and updates the status from there.
 
