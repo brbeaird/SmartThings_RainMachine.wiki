@@ -1,4 +1,4 @@
-1. Log in to [SmartThings web-based IDE](https://graph.api.smartthings.com/)
+1. Log in to [SmartThings web-based IDE](https://account.smartthings.com)
 2. Go to My Device Types > New SmartDevice. Click the "From Code" tab. Paste [RainMachine SmartDevice](https://raw.githubusercontent.com/brbeaird/SmartThings_RainMachine/master/devicetypes/brbeaird/rainmachine.src/rainmachine.groovy) script there. Click Publish > For Me
 3. Go to My SmartApps > New SmartApp. Click the "From Code" tab. Paste [RainMachine SmartApp](https://raw.githubusercontent.com/brbeaird/SmartThings_RainMachine/master/smartapps/brbeaird/rainmachine.src/rainmachine.groovy) script there. Click Publish > For Me
 4. On your phone app, open up SmartThings App. Click the Marketplace option at the bottom. Click the SmartApps tab at the top right. Scroll down to the bottom and choose "My Apps."
